@@ -1,0 +1,274 @@
+{
+  "knowledge_base": {
+    "name": "DemoTech HR Policy Knowledge Base",
+    "version": "1.0",
+    "effective_date": "2026-04-01",
+    "last_reviewed": "2026-04-01",
+    "organisation": "DemoTech India (fictional demonstration organisation)",
+    "currency": "INR",
+    "disclaimer": "Synthetic sample policies created only for an educational n8n AI-agent demonstration. These are not legal advice or real company policies. Replace with approved organisational policies before production use.",
+    "policies": [
+      {
+        "policy_id": "LEAVE-001",
+        "category": "leave",
+        "title": "Annual and Casual Leave",
+        "summary": "Leave entitlements and request conditions for eligible full-time employees.",
+        "applies_to": [
+          "full_time_employees"
+        ],
+        "rules": [
+          {
+            "rule_id": "LEAVE-001-R1",
+            "topic": "annual_leave_entitlement",
+            "question_examples": [
+              "How many annual leaves do I get?",
+              "What is my annual leave entitlement?"
+            ],
+            "answer": "Eligible full-time employees receive 18 working days of annual leave per calendar year.",
+            "conditions": [
+              "Entitlement is prorated for employees joining during the calendar year."
+            ],
+            "value": 18,
+            "unit": "working_days_per_calendar_year"
+          },
+          {
+            "rule_id": "LEAVE-001-R2",
+            "topic": "casual_leave_entitlement",
+            "question_examples": [
+              "How many casual leaves are available?",
+              "What is my casual leave balance entitlement?"
+            ],
+            "answer": "Eligible full-time employees receive 6 working days of casual leave per calendar year.",
+            "conditions": [
+              "Casual leave is intended for short, unplanned personal needs."
+            ],
+            "value": 6,
+            "unit": "working_days_per_calendar_year"
+          },
+          {
+            "rule_id": "LEAVE-001-R3",
+            "topic": "leave_application_notice",
+            "question_examples": [
+              "How early should I apply for leave?",
+              "What is the notice period for planned leave?"
+            ],
+            "answer": "Employees should submit planned annual leave requests at least 5 working days in advance.",
+            "conditions": [
+              "Approval depends on manager review and team capacity.",
+              "This notice guideline does not guarantee approval."
+            ],
+            "value": 5,
+            "unit": "working_days"
+          },
+          {
+            "rule_id": "LEAVE-001-R4",
+            "topic": "leave_carry_forward",
+            "question_examples": [
+              "Can I carry forward unused annual leave?",
+              "What happens to unused leave at year end?"
+            ],
+            "answer": "A maximum of 10 unused annual leave days may be carried forward to the next calendar year.",
+            "conditions": [
+              "Casual leave cannot be carried forward.",
+              "Any exception requires HR approval."
+            ],
+            "value": 10,
+            "unit": "days"
+          }
+        ],
+        "exceptions_and_escalations": [
+          "Requests for leave beyond the available balance must be referred to HR.",
+          "Disputes about leave balances must be referred to HR for verification.",
+          "Medical or statutory leave questions not explicitly covered in this sample policy must be escalated to HR."
+        ],
+        "owner": "HR Operations",
+        "human_approval_required_for": [
+          "exceptions",
+          "leave_balance_disputes",
+          "policy_interpretation"
+        ]
+      },
+      {
+        "policy_id": "REIMB-001",
+        "category": "reimbursement",
+        "title": "Employee Expense and Medical Reimbursement",
+        "summary": "Illustrative reimbursement limits and claim-submission requirements.",
+        "applies_to": [
+          "full_time_employees"
+        ],
+        "rules": [
+          {
+            "rule_id": "REIMB-001-R1",
+            "topic": "internet_reimbursement",
+            "question_examples": [
+              "What is the monthly internet reimbursement limit?",
+              "Can I claim my broadband bill?"
+            ],
+            "answer": "Eligible employees may claim internet expenses up to INR 1,000 per month.",
+            "conditions": [
+              "A valid bill or invoice is required.",
+              "Claims must relate to the employee's work-related internet service."
+            ],
+            "value": 1000,
+            "unit": "INR_per_month"
+          },
+          {
+            "rule_id": "REIMB-001-R2",
+            "topic": "medical_reimbursement",
+            "question_examples": [
+              "What is the medical reimbursement limit?",
+              "How much can I claim for medical expenses?"
+            ],
+            "answer": "Eligible employees may claim up to INR 15,000 per calendar year under this sample medical reimbursement benefit.",
+            "conditions": [
+              "Original or digitally verifiable supporting bills are required.",
+              "The claim is subject to HR and Finance validation."
+            ],
+            "value": 15000,
+            "unit": "INR_per_calendar_year"
+          },
+          {
+            "rule_id": "REIMB-001-R3",
+            "topic": "claim_submission_deadline",
+            "question_examples": [
+              "When should I submit reimbursement claims?",
+              "What is the deadline for expense claims?"
+            ],
+            "answer": "Employees should submit eligible reimbursement claims within 30 calendar days of the expense date.",
+            "conditions": [
+              "Late submissions require HR review and are not automatically approved."
+            ],
+            "value": 30,
+            "unit": "calendar_days_from_expense_date"
+          },
+          {
+            "rule_id": "REIMB-001-R4",
+            "topic": "supporting_documents",
+            "question_examples": [
+              "What documents are needed for reimbursement?",
+              "Do I need to upload bills?"
+            ],
+            "answer": "Employees must provide a valid invoice or receipt and any supporting documents required for the claim category.",
+            "conditions": [
+              "Incomplete claims may be returned for additional information.",
+              "Never share bank account details, medical records, or other sensitive personal information in an unsecured chat."
+            ],
+            "value": null,
+            "unit": null
+          }
+        ],
+        "exceptions_and_escalations": [
+          "Claims exceeding the stated limits must be referred to HR or Finance.",
+          "Rejected or disputed claims must be referred to HR or Finance.",
+          "Questions about tax treatment or statutory benefits must be escalated to the appropriate HR or Finance specialist."
+        ],
+        "owner": "HR Operations and Finance",
+        "human_approval_required_for": [
+          "claim_approval",
+          "exceptions",
+          "disputes",
+          "tax_interpretation"
+        ]
+      },
+      {
+        "policy_id": "ONBOARD-001",
+        "category": "onboarding",
+        "title": "New Employee Onboarding",
+        "summary": "Illustrative joining documents and first-week onboarding steps.",
+        "applies_to": [
+          "new_employees"
+        ],
+        "rules": [
+          {
+            "rule_id": "ONBOARD-001-R1",
+            "topic": "joining_documents",
+            "question_examples": [
+              "What documents should I bring on my first day?",
+              "Which documents are needed for onboarding?"
+            ],
+            "answer": "New employees should provide a government-issued identity proof, PAN details, address proof, bank account proof, education certificates, previous employment or relieving documents where applicable, and recent photographs if requested.",
+            "conditions": [
+              "Only documents requested through the organisation's approved onboarding channel should be submitted.",
+              "Do not send identity or bank documents through an unverified email address or public chat."
+            ],
+            "value": null,
+            "unit": null
+          },
+          {
+            "rule_id": "ONBOARD-001-R2",
+            "topic": "first_day",
+            "question_examples": [
+              "What happens on my first day?",
+              "What should I expect on day one?"
+            ],
+            "answer": "The typical first-day process includes identity and document verification, completion of joining formalities, account and equipment coordination, and an introduction to the manager and team.",
+            "conditions": [
+              "The exact schedule is shared by the HR or onboarding coordinator."
+            ],
+            "value": null,
+            "unit": null
+          },
+          {
+            "rule_id": "ONBOARD-001-R3",
+            "topic": "it_access",
+            "question_examples": [
+              "When will I get my laptop and system access?",
+              "Who helps with IT access?"
+            ],
+            "answer": "Laptop allocation and system access are coordinated by the IT support team, with onboarding coordination from HR.",
+            "conditions": [
+              "Delivery timing depends on role, location, equipment availability and access approvals.",
+              "The agent must not promise a specific delivery date unless a verified source provides one."
+            ],
+            "value": null,
+            "unit": null
+          },
+          {
+            "rule_id": "ONBOARD-001-R4",
+            "topic": "onboarding_support",
+            "question_examples": [
+              "Who should I contact if my onboarding is incomplete?",
+              "I have not received my joining instructions. What should I do?"
+            ],
+            "answer": "Contact the assigned HR or onboarding coordinator for help with incomplete joining formalities.",
+            "conditions": [
+              "If the employee does not know the coordinator, the query should be routed to HR Operations."
+            ],
+            "value": null,
+            "unit": null
+          }
+        ],
+        "exceptions_and_escalations": [
+          "Missing or disputed employment documents must be referred to HR.",
+          "Requests involving immigration, work authorisation, background-check disputes or legal matters must be escalated to HR.",
+          "Never ask an employee to disclose passwords, OTPs or full financial credentials."
+        ],
+        "owner": "HR Onboarding",
+        "human_approval_required_for": [
+          "document_exceptions",
+          "background_check_disputes",
+          "legal_or_immigration_questions"
+        ]
+      }
+    ],
+    "global_agent_guidance": {
+      "answer_only_from_approved_policy": true,
+      "if_information_missing": "State that the knowledge base does not contain the answer and offer HR escalation. Do not guess.",
+      "if_policies_conflict": "Do not choose one policy yourself. Escalate to HR for clarification.",
+      "sensitive_topics": [
+        "harassment",
+        "discrimination",
+        "retaliation",
+        "resignation_pressure",
+        "termination",
+        "disciplinary_action",
+        "pay_disputes",
+        "medical_emergency",
+        "legal_complaint"
+      ],
+      "sensitive_topic_action": "Do not attempt to investigate, judge, or resolve the matter. Respond empathetically and route the employee to the appropriate HR contact or designated human support channel.",
+      "privacy": "Do not request or expose passwords, OTPs, government ID numbers, bank account numbers, or detailed medical records in chat.",
+      "authority_boundary": "The agent provides policy information only. It cannot approve leave, approve reimbursements, change employee records, or make employment decisions."
+    }
+  }
+}
